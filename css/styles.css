@@ -27,11 +27,17 @@ img {
   display: block;
 }
 
+h1,h2,h3,p{
+  margin: 0px;
+}
 
 .container {
   max-width: 1158px;
   margin: 0 auto;
   padding: 0 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
 
 
@@ -39,11 +45,6 @@ header {
   border-bottom: 1px solid #E7E9FC;
 }
 
-.header-container {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
 
 .left-side-nav {
   display: flex;
@@ -177,7 +178,7 @@ header {
 
 .small-worker-boxes {
   display: flex;
-  gap: 24px;
+  gap: 48px;
 }
 
 .team-card {
@@ -254,4 +255,5 @@ header {
   white-space: nowrap;
   clip-path: inset(100%);
   overflow: hidden;
+  clip: rect(0 0 0 0);
 }
