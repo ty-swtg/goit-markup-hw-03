@@ -188,6 +188,7 @@ header {
 }
 
 .team-card {
+  flex-basis: calc((100% - 72px) / 4);
   background-color: #FFFFFF;
   border-radius: 0 0 4px 4px;
   text-align: center;
