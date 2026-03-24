@@ -101,6 +101,7 @@ header {
 }
 
 .nav-contacts-link {
+  display: block;
   color: #434455;
   padding: 24px 0;
 }
